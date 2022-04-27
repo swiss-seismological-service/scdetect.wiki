@@ -1,0 +1,7 @@
+SCDetect - Computationally efficient earthquake detection
+*********************************************************
+
+
+
+
+
