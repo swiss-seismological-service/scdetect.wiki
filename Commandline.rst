@@ -1,18 +1,20 @@
-As `scdetect-cc` is a *standard* SeisComP extension module a list of available
+
+As ``scdetect-cc`` is a *standard* SeisComP extension module a list of available
 commandline options can be obtained with
 
-```bash
-scdetect-cc -h
-```
+.. code-block:: bash
 
-### **Generic**
+   scdetect-cc -h
+
+**Generic**
+^^^^^^^^^^^^^^^
 
   **--config-file arg**    
 
    Use alternative configuration file
 
   **--plugins arg**                         
-  
+
    Load given plugins
 
   **--auto-shutdown arg (=0)**              
@@ -32,7 +34,7 @@ scdetect-cc -h
    Produce help message.
 
   **-V [ --version ]**                      
-   
+
    Show version information.
 
   **--print-config-vars**                   
@@ -51,25 +53,25 @@ scdetect-cc -h
 
    Run as daemon.
 
-
-### **Verbosity**
+**Verbosity**
+^^^^^^^^^^^^^^^^^
 
  **-q,  [ --quiet ] arg**      
-             
+
    Quiet mode: no logging output
 
   **--verbosity arg**   
-                    
+
    Verbosity level [0..4]
 
   **--print-context arg**                   
-   
+
    Print source file and line number
 
   **--print-component arg**                 
 
    Print the log component (default: file:1, stdout:0)
- 
+
  **--component arg**                       
 
 Limits the logging to a certain component. This option can be given more than once 
@@ -84,7 +86,6 @@ debug mode: --verbosity=4 --console=1  --trace
 
 trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
 
-
   **--log-file arg**                      
 
    Use alternative log file
@@ -98,14 +99,15 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
    Use syslog
 
   **-l [ --lockfile ] arg**                
-   
+
    Path to lock file
 
   **-v [ --v ]**                            
 
    Increase verbosity level (may be repeated, eg. -vv).
 
-### **Database**
+**Database**
+^^^^^^^^^^^^^^^^
 
   **--db-driver-list**                      
 
@@ -131,7 +133,8 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
 
    load events from the given database or file, format: [service://]location
 
-### **Messaging**
+**Messaging**
+^^^^^^^^^^^^^^^^^
 
   **-u [ --user ] arg (=scdetect-cc)**     
 
@@ -161,7 +164,8 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
 
    Sets sending of a start- and a stop message.
 
-### **Records**
+**Records**
+^^^^^^^^^^^^^^^
 
   **--record-driver-list**                  
 
@@ -180,7 +184,7 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
  Specify a type for the records being read.
 
   **--record-starttime arg** 
-              
+
    defines a start time (YYYY-MM-DDTHH:MM:SS formatted) for requesting records from the configured archive recordstream; implicitly 
    enables reprocessing/playback mode
 
@@ -189,7 +193,8 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
    defines an end time (YYYY-MM-DDTHH:MM:SS formatted) for requesting records from the configured archive recordstream; implicitly 
    enables reprocessing/playback mode
 
-### **Mode**
+**Mode**
+^^^^^^^^^^^^
 
   **--offline**                             
 
@@ -200,7 +205,7 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
    do not send any objects
 
   **--ep arg** 
-                             
+
    same as --no-publish, but outputs all event parameters scml formatted; specifying the output path as '-' (a single dash) will force 
    the output to be redirected to stdout
 
@@ -213,19 +218,19 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
    load template waveform data from the configured recordstream and save it in the module's caching directory, then exit
 
   **--templates-reload**         
-           
+
    force reloading template waveform data and omit cached waveform data
 
   **--amplitudes-force arg**                
 
    enables/disables the calculation of amplitudes regardless of the configuration provided on detector configuration level granularity
 
-
   **--magnitudes-force arg** 
 
    enables/disables the calculation of magnitudes regardless of the configuration provided on detector configuration level granularity
 
-### ****Monitor****
+**\ **Monitor**\ **
+^^^^^^^^^^^^^^^^^^^^^^^
 
   **--monitor-throughput-info-threshold arg**
 
@@ -239,17 +244,17 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
 
    log message interval in seconds for object throughput monitoring
 
-### **Input**
+**Input**
+^^^^^^^^^^^^^
 
   **--templates-json arg**
-                                        
+
    path to a template configuration file (json-formatted)
 
   **--templates-family-json arg**           
 
    path to a template family configurationfile (json-formatted)
 
-
 For a general more in-depth introduction on how to use SeisComP modules
 including their particular configuration, please refer to
-the [SeisComP documentation](https://www.seiscomp.de/doc/index.html).
+the `SeisComP documentation <https://www.seiscomp.de/doc/index.html>`_.
