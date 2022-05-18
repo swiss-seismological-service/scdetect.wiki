@@ -229,8 +229,8 @@ trace mode: --verbosity=4 --console=1 --print-component=1 --print-context=1
 
    enables/disables the calculation of magnitudes regardless of the configuration provided on detector configuration level granularity
 
-**\ **Monitor**\ **
-^^^^^^^^^^^^^^^^^^^^^^^
+**Monitor**
+^^^^^^^^^^^^^^^
 
   **--monitor-throughput-info-threshold arg**
 
