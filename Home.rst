@@ -25,7 +25,6 @@ Content
 =======
 
 
-* [[Installation|Installation]]
 * [[Getting Started|Getting Started]]
 * [[SCDetect for Dummies|SCDetect for Dummies]]
 * [[Theoretical Background|Theoretical Background]]
@@ -52,14 +51,6 @@ DOI: https://doi.org/10.5194/egusphere-egu22-12443
 
    **NOTE**\ : A manuscript is currently in preparation.
 
-
-Issues & Contributions
-======================
-
-Please report bugs, issues, feature requests, etc on
-`GitHub <https://github.com/damb/scdetect/issues>`_.
-
-Contributions are very welcome. Made with :two_hearts: :rainbow:.
 
 Help & Feedback
 ===============
