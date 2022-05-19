@@ -1,4 +1,3 @@
-
 Inventory, events and configuration
 ===================================
 

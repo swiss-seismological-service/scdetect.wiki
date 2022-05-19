@@ -91,7 +91,7 @@ configuration parameters:
   ``"maximumLatency"``\ : The maximum data latency in seconds tolerated with regard
   to ``NOW``. If data arrive later than the value specified it is not used,
   anymore. Note that data latency is not validated if ``scdetect-cc`` is run in
-  `\ *playback mode* <#playback>`_.
+  `playback mode <Data-and-Resources/#playback>`_.
 
 * 
   ``"methodId"``\ : The origin method identifier which will be added to declared

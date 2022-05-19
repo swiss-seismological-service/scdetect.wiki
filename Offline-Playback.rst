@@ -1,10 +1,5 @@
-.. role:: raw-html-m2r(raw)
-   :format: html
-
-
 *Offline Playback*\ s allow you to process historical data without the need to run
-a\ :raw-html-m2r:`<br>`
-`seedlink <https://www.seiscomp.de/doc/apps/seedlink.html>`_
+a `seedlink <https://www.seiscomp.de/doc/apps/seedlink.html>`_
 server. Therefore, the processing is going to be mostly file based. This
 approach is ideal if you quickly want to process a chunk of data, dump the
 results to a file which may be used for further processing.
@@ -173,9 +168,8 @@ is ``smi:ch.ethz.sed/sc3a/origin/NLL.20191105125505.255283.1897990``.
 
    **NOTE**\ : at the time being you cannot download station magnitudes from
    SeisComP's ``fdsnws-event`` service implementation. For the purpose of this
-   tutorial you can get the template
-   `Eventparameters configuration <https://github.com/damb/scdetect/wiki/data/getting.started.tar.xz>`_
-   from `here <https://github.com/damb/scdetect/wiki/data/ex-01/template.scml>`_.
+   tutorial you can get the template Eventparameter configuration from
+   `here <https://github.com/damb/scdetect/wiki/data/ex-01/template.scml>`_.
    Of course, you can also modify this tutorial to match your needs.
 
 
@@ -285,14 +279,14 @@ file:
 
 #. 
    Now, let's create and assign the bindings configuration. For simplicity,
-   open `\ ``scconfig`` <https://www.seiscomp.de/doc/apps/scconfig.html>`_
+   open `scconfig <https://www.seiscomp.de/doc/apps/scconfig.html>`_
 
    .. code-block:: bash
 
        $SEISCOMP_ROOT/bin/seiscomp exec scconfig &
 
-   Then navigate to the `\ *bindings
-   panel* <https://www.seiscomp.de/doc/apps/scconfig.html#bindings-panel>`_ [1]
+   Then navigate to the `bindings
+   panel <https://www.seiscomp.de/doc/apps/scconfig.html#bindings-panel>`_ [1]
    . In the *module tree* select *scdetect-cc* [2] in the upper area,
    right-click and select *Add scdetect-cc profile*.
 
@@ -324,9 +318,8 @@ file:
 
 #. 
    Next, save the configuration bindings to the database. Navigate
-   to `\ ``scconfig`` <https://www.seiscomp.de/doc/apps/scconfig.html>`_\ '
-   s `\ *system
-   panel* <https://www.seiscomp.de/doc/apps/scconfig.html#system-panel>`_
+   to `scconfig <https://www.seiscomp.de/doc/apps/scconfig.html>`_\ '
+   s `system panel <https://www.seiscomp.de/doc/apps/scconfig.html#system-panel>`_
    and press the *Update configuration* button in the toolbar on the top.
 
 #. 
@@ -517,7 +510,7 @@ Template EventParameters
 Download the template EventParameter data for the
 template ``originId`` ``smi:ch.ethz.sed/sc3a/origin/NLL.20191105125505.255283.1897990``
 from the database
-with `\ ``scxmldump`` <https://www.seiscomp.de/doc/apps/scxmldump.html>`_\ :
+with `scxmldump <https://www.seiscomp.de/doc/apps/scxmldump.html>`_\ :
 
 .. code-block:: bash
 
@@ -613,7 +606,7 @@ magnitudes and network magnitudes. When using multiple detectors, the
 resulting ``results.scml`` file will, in theory at least, contain earthquakes
 detected from different templates (i.e. detectors). An easy way merge these
 detections into events is to
-use `\ ``scevent`` <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_.
+use `scevent <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_.
 Before, make sure you've set the desired ``eventAssociation`` related module
 configuration parameters, e.g.
 
@@ -626,7 +619,7 @@ configuration parameters, e.g.
    </p>
 
 
-Then, run `\ ``scevent`` <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_\ :
+Then, run `scevent <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_\ :
 
 .. code-block:: bash
 
@@ -639,7 +632,7 @@ Screen results
 ^^^^^^^^^^^^^^
 
 The last step is to visualize the results. First we need to
-launch `\ ``scolv`` <https://www.seiscomp.de/doc/apps/scolv.html>`_\ :
+launch `scolv <https://www.seiscomp.de/doc/apps/scolv.html>`_\ :
 
 .. code-block:: bash
 
@@ -650,12 +643,12 @@ launch `\ ``scolv`` <https://www.seiscomp.de/doc/apps/scolv.html>`_\ :
      --inventory-db stations.scml \
      --record-url "fdsnws://eida-federator.ethz.ch/fdsnws/dataselect/1/query"  &
 
-Here, we run `\ ``scolv`` <https://www.seiscomp.de/doc/apps/scolv.html>`_ without
+Here, we run `scolv <https://www.seiscomp.de/doc/apps/scolv.html>`_ without
 using a database. Besides, waveform data is fetched from FDSN web services.
 
-Once `\ ``scolv`` <https://www.seiscomp.de/doc/apps/scolv.html>`_ is up and running
+Once `scolv <https://www.seiscomp.de/doc/apps/scolv.html>`_ is up and running
 import the ``event.catalog.scml`` file which was previously generated
-with `\ ``scevent`` <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_.
+with `scevent <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_.
 
 Example: Multi-detector - Multi-station - Multi-channel detection
 -----------------------------------------------------------------
@@ -1022,7 +1015,7 @@ Download the template EventParameter data for the template ``originId``
 s ``smi:ch.ethz.sed/sc3a/origin/NLL.20191105141052.482388.186933``
 , ``smi:ch.ethz.sed/sc3a/origin/NLL.20191106214318.866617.258170``\ ,
 and ``smi:ch.ethz.sed/sc3a/origin/NLL.20191106214119.274905.257656`` from the
-database with `\ ``scxmldump`` <https://www.seiscomp.de/doc/apps/scxmldump.html>`_\ :
+database with `scxmldump <https://www.seiscomp.de/doc/apps/scxmldump.html>`_\ :
 
 .. code-block:: bash
 
@@ -1127,7 +1120,7 @@ This will create a catalog which is stored in the ``event.catalog.scml`` file.
 Screen results
 ^^^^^^^^^^^^^^
 
-To screen visualize the results launch `\ ``scolv`` <https://www.seiscomp.de/doc/apps/scolv.html>`_ with
+To screen visualize the results launch `scolv <https://www.seiscomp.de/doc/apps/scolv.html>`_ with
 
 .. code-block:: bash
 
@@ -1138,6 +1131,6 @@ To screen visualize the results launch `\ ``scolv`` <https://www.seiscomp.de/doc
      --inventory-db stations.scml \
      --record-url "fdsnws://eida-federator.ethz.ch/fdsnws/dataselect/1/query" &
 
-Once `\ ``scolv`` <https://www.seiscomp.de/doc/apps/scolv.html>`_ is up and running
+Once `scolv <https://www.seiscomp.de/doc/apps/scolv.html>`_ is up and running
 import the ``event.catalog.scml`` file which was previously generated
-with `\ ``scevent`` <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_.
+with `scevent <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_.

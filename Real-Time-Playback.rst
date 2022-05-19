@@ -1,4 +1,3 @@
-
 This example requires a bit more of experience
 with `SeisComP <https://www.seiscomp.de/>`_. If you're not familiar with
 the `SeisComP <https://www.seiscomp.de/>`_\ , or ``scdetect-cc``\ , yet, we recommend
@@ -48,11 +47,11 @@ Bindings configuration
 * 
   Global bindings are required for each sensor in order to display the waveform
   data
-  with `\ ``scrttv`` <https://www.seiscomp.de/doc/base/tutorials/waveformplayback.html>`_
+  with `scrttv <https://www.seiscomp.de/doc/base/tutorials/waveformplayback.html>`_
   .
 
 * 
-  Also, create `\ ``seedlink`` <https://www.seiscomp.de/doc/apps/seedlink.html>`_
+  Also, create `seedlink <https://www.seiscomp.de/doc/apps/seedlink.html>`_
   bindings configuration and configure the *mseedfifo - mseedfifo_plugin*
   source.
 
@@ -67,7 +66,7 @@ Template EventParameters
 
 Make sure that the template EventParameter data is available in your SeisComP
 database. Template EventParameter data may be imported to the SeisComP database
-with e.g. `\ ``scdispatch`` <https://www.seiscomp.de/doc/apps/scdispatch.html>`_.
+with e.g. `scdispatch <https://www.seiscomp.de/doc/apps/scdispatch.html>`_.
 
 Waveform data
 -------------
@@ -85,7 +84,7 @@ SeisComP configuration
 
 
 * 
-  Enable the `\ ``seedlink`` <https://www.seiscomp.de/doc/apps/seedlink.html>`_ module
+  Enable the `seedlink <https://www.seiscomp.de/doc/apps/seedlink.html>`_ module
   configuration option ``msrtsimul``.
 
 * 
@@ -93,7 +92,7 @@ SeisComP configuration
   don't want to specify the parameter on the commandline.
 
 * 
-  Configure `\ ``scevent`` <https://www.seiscomp.de/doc/apps/seedlink.html>`_
+  Configure `scevent <https://www.seiscomp.de/doc/apps/seedlink.html>`_
   according to your needs.
 
 Playback
@@ -108,7 +107,7 @@ Playback
 
 
 * Open a few GUIs to
-  monitor `\ ``scmaster`` <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_
+  monitor `scmaster <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_
   and events
 
 .. code-block:: bash

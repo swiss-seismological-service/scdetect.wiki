@@ -22,11 +22,11 @@ for the stations of interest is required:
 * 
   Global bindings are required for each sensor in order to display the waveform
   data
-  with `\ ``scrttv`` <https://www.seiscomp.de/doc/base/tutorials/waveformplayback.html>`_
+  with `scrttv <https://www.seiscomp.de/doc/base/tutorials/waveformplayback.html>`_
   .
 
 * 
-  Also, create `\ ``seedlink`` <https://www.seiscomp.de/doc/apps/seedlink.html>`_
+  Also, create `seedlink <https://www.seiscomp.de/doc/apps/seedlink.html>`_
   bindings configuration with the correct source plugin enabled.
 
 * 
@@ -50,7 +50,7 @@ Real-time monitoring and detection
 ----------------------------------
 
 Open a few GUIs to
-monitor `\ ``scmaster`` <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_
+monitor `scmaster <https://docs.gempa.de/seiscomp/current/apps/scevent.html>`_
 and events
 
 .. code-block:: bash
